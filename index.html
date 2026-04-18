@@ -1440,7 +1440,7 @@ function lss(key, val) {
 
 // ===== SPLASH =====
 function initSplash() {
-  if (ls('bday_seen', false)) {
+  if (ls('bday_seen_18apr2026', false)) {
     document.getElementById('splash').classList.add('hidden');
     startApp();
     return;
@@ -1481,7 +1481,7 @@ function spawnConfetti() {
 }
 
 function enterApp() {
-  lss('bday_seen', true);
+  lss('bday_seen_18apr2026', true);
   const reveal = document.getElementById('birthday-reveal');
   reveal.classList.add('done');
   setTimeout(() => {
